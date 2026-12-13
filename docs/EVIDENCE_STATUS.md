@@ -12,11 +12,3 @@
 | Figure PNGs `fig1`–`fig8` | Exact visual assets supplied | Several AI-generated panels contain unsupported or incorrect experimental annotations |
 | Manuscript and supplement | Outside this release | Check against the separately supplied submission |
 | EVENET checkpoint benchmark | Not completed | No executed direct comparator claim |
-
-## Figure handling policy
-
-Do not relabel the eight supplied design previews as verified figures. Once the underlying panel values, confidence levels, tests and model rankings are rebuilt from archived records, publish verified replacements under `figures/verified/`, accompanied by the plotting source, input data hashes and a caption reconciliation register.
-
-## Missing finalization tasks
-
-Complete the author-blind repository audit (including GitHub ownership), figure/data correspondence check, manuscript-to-supplementary numbering reconciliation, bibliography verification, deposited prediction data availability statement, and release/licence decisions before making the repository public.
