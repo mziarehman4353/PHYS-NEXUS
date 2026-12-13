@@ -15,10 +15,6 @@ In the external analysis of 13 unique conditions, the DeepSet tail objective imp
 | ERM | 0.869796 | 0.845401 | 0.221951 |
 | Tail | 0.871604 | 0.889130 | 0.235033 |
 
-Compare the `raw` rows for `64_deepset_erm_0.0` and `64_deepset_tail_0.5` in the [M9A results table](figures/archived_batch_3/unique13_recomputed.csv). This comparison applies to the fitted models and evaluation conditions below.
-
-> **Figure caution** ? The eight [design previews](figures/design_previews/) contain unsupported annotations. Use the archived tables for numerical checks.
-
 ## Study at a glance
 
 | Dimension | Description |
@@ -46,16 +42,6 @@ Compare the `raw` rows for `64_deepset_erm_0.0` and `64_deepset_tail_0.5` in the
 ## Verify the download
 
 From the repository root, run `python verify.py` with Python 3.9 or newer. The script checks byte counts and SHA-256 hashes against the [manifest](ASSET_MANIFEST.json) without executing research code. The four primary notebooks retain saved outputs. Manuscript and supplementary documents are outside this package.
-
-## Scientific boundaries
-
-The experiments use **simulated data** and synthetic constituent-removal operators. Exact representation matching does not establish generator-ancestry independence. The proposed physical-attention controls did not establish mechanism superiority. Pretrained EVENET checkpoints were not successfully run and are **not** compared head-to-head. Statistical contrasts were developed retrospectively after external outcomes were available and remain conditional on the fitted models. This repository does not claim detector-level experimental validation, direct physics discovery, or a novel state-of-the-art algorithm.
-
-We acknowledge the intellectual contribution of [EVENET](https://doi.org/10.1038/s42256-026-01322-9), alongside the source datasets [TopTagging](https://doi.org/10.5281/zenodo.2603256) and [HLS4ML](https://doi.org/10.5281/zenodo.3601436); this work is independent and does not imply official affiliation or endorsement.
-
-## Access and anonymity
-
-**A personal GitHub account, profile, commits or repository ownership remain identifiable even when files are scrubbed.** For double-anonymized review, use an independently anonymized repository/mirror rather than a personal GitHub URL. The release should remain private until figure and claim-level audits and review requirements are satisfied.
 
 ## Reproduction
 
