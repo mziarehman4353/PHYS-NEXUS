@@ -7,4 +7,3 @@
 | EVENET research paper | https://doi.org/10.1038/s42256-026-01322-9 | Intellectual precedent; no successful downloaded-checkpoint forward inference in this project |
 | EVENET repository | https://github.com/EveNet-HEP/EveNet-Full | Reference software, not a reproduced benchmark |
 
-No third-party HDF5 dataset or pretrained model checkpoint is bundled by this repository publication process. The upstream resources must be acquired from their own sources, honoring the original terms.
