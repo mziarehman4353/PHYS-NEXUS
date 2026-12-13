@@ -20,5 +20,3 @@
 **Part IV — M6A–M8A.** Check eligibility, four-vector numerical diagnostics, historical-experiment exclusion, frozen model list, source calibration, reserved source and external tests, paired statistics, and checkpoint/protocol continuity.
 
 **Supplemental evidence.** The `audit/` directory includes M8B source-calibration and aggregation diagnostic records plus the M9A evidence reconciliation lock. These are separate from the four primary merged notebooks, which stop at M8A.
-
-**Important limitations.** The manuscript remains under scientific and visual audit. The eight supplied figure PNGs are author-design previews, not validated numerical renderings. The main manuscript also contains embedded figures and numerical statements that should be checked against the archived results before submission. Model checkpoints, raw jets and large prediction archives have not been republished here.
