@@ -1,0 +1,8 @@
+claim,status,evidence
+Matched DeepSet tail vs ERM discrimination,SUPPORTED_BOUNDED,M8B unique13 delta AUROC +0.001808
+Matched DeepSet tail vs ERM log loss improvement,CONTRADICTED_EXTERNAL,M8B unique13 delta LL +0.043728
+Universal best AUROC model,REJECTED,Attention tail leads unique13
+Universal calibration improvement,REJECTED,Model-dependent effects
+Original algorithm novelty,HOLD,No novelty closure
+Foundation model,UNSUPPORTED,No demonstrated multitask foundation model
+Independent ancestry or real detector validation,HOLD,Separate simulated corpus only

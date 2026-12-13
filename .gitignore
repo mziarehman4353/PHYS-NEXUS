@@ -1,0 +1,16 @@
+# Sensitive or oversized research artifacts
+.env
+.env.*
+*.pem
+*.key
+*token*
+*.h5
+*.hdf5
+*.ckpt
+*.pt
+*.pth
+*.pkl
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.tmp
